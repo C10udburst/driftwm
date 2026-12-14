@@ -588,6 +588,7 @@ supports the `wlr-layer-shell` protocol), just without compositor-specific featu
 - [Driftmap](https://github.com/rywby-dot/driftwm-minimap) — interactive overlay minimap for driftwm
 - [driftwm-settings](https://github.com/wwmaxik/driftwm-settings) — Iced GUI config editor
 - [DriftGlide](https://github.com/wwmaxik/driftglide) — Gesture navigation bar & Circle to Search with Gemini Vision
+- [Noctalia Driftwm Minimap](https://github.com/c10udburst/noctalia-v5#driftwm-minimap) — A minimap plugin for noctalia shell.
 - [driftwm-noctalia](https://github.com/youssefvdel/driftwm-noctalia) — noctalia shell fork adapted for driftwm
 - [Just Enough Shell](https://github.com/ORFLEM/just_enough_shell) — minimal QuickShell desktop shell, driftwm-focused
 - [Gallery](https://github.com/malbiruk/driftwm/discussions/143) — community shaders & rices, share your own
